@@ -14,3 +14,11 @@ services:
       KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
+  kafkahq:
+    image: tchiotludo/kafkahq
+    ports:
+      -  "8080:8080"
+    volumes:
+      - ./app-config.yml:/app/application.yml
+    depends_on:
+      - kafka

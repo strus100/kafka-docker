@@ -1,0 +1,5 @@
+kafkahq:
+  connections:
+    ssl-dev:
+      properties:
+        bootstrap-servers: "172.29.224.1:9092"
